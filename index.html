@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102e47">
+<meta name="description" content="캐나다 ECCC GDPS 동아시아 해면기압·누적강수량, 한반도 3시간강수, 시계열도, WINTEM 및 단열선도">
+<title>ECCC GDPS(캐나다 기상모델)</title>
+<link rel="icon" href="./icon192.png">
+<link rel="apple-touch-icon" href="./icon192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<style>
+html,body,iframe{margin:0;width:100%;height:100%;border:0;display:block}
+body{background:#e9eef2;overflow:hidden}
+</style>
+</head>
+<body>
+<iframe title="ECCC GDPS 예보 자료" allowfullscreen></iframe>
+<script>
+const viewer=document.querySelector('iframe')
+function displayForecast(){
+ viewer.src='https://game4922-sketch.github.io/weather-korea/'+(location.hash==='#east'?'#east':'')
+}
+displayForecast()
+window.addEventListener('hashchange',displayForecast)
+</script>
+<noscript>예보도를 보려면 자바스크립트를 켜 주세요.</noscript>
+</body>
+</html>
