@@ -17,7 +17,7 @@ body{background:#e9eef2;overflow:hidden}
 <body>
 <iframe title="ECCC GDPS 예보 자료" allowfullscreen></iframe>
 <script>
-const viewer=document.querySelector('iframe'),stamp=Date.now()
+const viewer=document.querySelector('iframe'),stamp=Math.floor(Date.now()/300000)
 function displayForecast(){
  viewer.src='https://game4922-sketch.github.io/weather-korea/?v='+stamp+(location.hash==='#east'?'#east':'')
 }
